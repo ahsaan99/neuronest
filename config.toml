@@ -1,0 +1,9 @@
+# Neuronest AI: calm colours and local-first defaults.
+[theme]
+primaryColor = "#2f6f8f"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
